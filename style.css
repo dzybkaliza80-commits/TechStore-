@@ -1,0 +1,87 @@
+img {
+    height: 300px;
+}
+
+.header {
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+
+
+.header h1 {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.product {
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+button {
+    padding: 10px 20px;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.menu {
+    background-color: #222;
+    padding: 10px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: 100px;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.menu a {
+    display: inline-block;
+    padding: 10px;
+    background-color: #555;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.menu a:last-child {
+    margin-left: auto;
+}
+
+.menu a:nth-child(2) {
+    flex-grow: 1;
+}
+
+.menu a.special {
+    flex: 1;
+}
+
+.menu a:hover {
+    background-color: #888;
+}
+
+.menu a.active {
+    background-color: #0088cc;
+}
+
+.menu a.hidden {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .menu {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .
+}
